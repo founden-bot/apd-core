@@ -28,7 +28,7 @@ sources:
   - name: Zenodo archive (DOI 10.5281/zenodo.24841616)
     access_url: https://zenodo.org/records/24841616
   - name: Live JSON API
-    access_url: https://trtcompare.co/api/v1/prices
+    access_url: https://trtcompare.co/api/v1/prices?drug=testosterone
 references:
   - title: TRTcompare.co Open Data & Methodology
     reference: https://trtcompare.co/data
