@@ -1,0 +1,36 @@
+---
+title: US Online Hair Loss Treatment Prices
+homepage: https://hairlosscompare.com/data
+category: Healthcare
+description: What US online clinics, telehealth services, pharmacies, and retailers charge self-pay patients for hair-loss treatments (oral and topical finasteride, oral and topical minoxidil, finasteride and minoxidil combination formulas, dutasteride, and spironolactone), plus companion tables of multi-month plan renewal costs (first charge, refill cadence, and 12-month total) and US, UK, and Turkey hair transplant clinic pricing. Every price is read directly from the provider's own website in its own words, with supply period, formulation, audience (men or women), source URL, and check date; unstated terms are left empty.
+version: "2026-12-04"
+keywords: hair loss, alopecia, finasteride, minoxidil, dutasteride, spironolactone, telehealth, hair transplant, price transparency, healthcare prices, self-pay, United States, CSV, JSON
+image:
+temporal: Prices read from November 2026 onward, re-checked daily
+spatial: United States
+access_level: public
+copyrights: Prices as published by each provider on its own website
+accrual_periodicity: daily (prices re-checked daily and mirrored weekly to Zenodo)
+specification: CSV (UTF-8) and JSON with column schema and README defining every field
+data_quality: true
+data_dictionary: https://github.com/founden-bot/hair-loss-prices#columns
+language: en
+license: CC BY 4.0
+publisher:
+  - name: HairLossCompare.com
+    web: https://hairlosscompare.com
+organization:
+  - name: HairLossCompare.com
+    web: https://hairlosscompare.com
+issued_time: "2026-11-26"
+sources:
+  - name: Live CSV of online hair-loss treatment prices
+    access_url: https://hairlosscompare.com/data/hair-loss-prices.csv
+  - name: Live JSON of online hair-loss treatment prices
+    access_url: https://hairlosscompare.com/data/hair-loss-prices.json
+  - name: GitHub mirror (medication prices, plan renewal costs, and transplant prices)
+    access_url: https://github.com/founden-bot/hair-loss-prices
+  - name: Hugging Face dataset
+    access_url: https://huggingface.co/datasets/hairlosscompare/hair-loss-prices
+  - name: Zenodo permanent archive (concept DOI)
+    access_url: https://doi.org/10.5281/zenodo.24548073
