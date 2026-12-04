@@ -1,0 +1,40 @@
+title: US Online TRT Clinic Prices and First-Year Cost Dataset
+homepage: https://trtcompare.co/data
+category: Healthcare
+description: Dated cash prices and full first-year cost breakdowns across 39+ US online testosterone replacement therapy (TRT) telehealth clinics. Covers testosterone cypionate injections, topical creams, oral capsules, enclomiphene, clomiphene, hCG, and anastrozole, alongside required memberships, baseline and follow-up lab panel fees, state availability, FDA warning letters, BBB grades, and Trustpilot review labels. Every price is quoted from the clinic's own page with its source URL and verification date. Published in CSV and JSON under CC-BY-4.0 with a Zenodo DOI and live API.
+version: 1.0
+keywords: trt, testosterone, telehealth, healthcare pricing, cash prices, enclomiphene, hormone therapy, us clinics, price transparency
+image:
+temporal: 2026
+spatial: USA
+access_level: public
+copyrights: TRTcompare.co
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://trtcompare.co/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: TRTcompare.co
+    web: https://trtcompare.co
+organization:
+  - name: TRTcompare.co
+    web: https://trtcompare.co
+issued_time: 2026.11
+sources:
+  - name: Clinic cash prices (CSV)
+    access_url: https://trtcompare.co/data/trt-clinic-prices.csv
+  - name: First-year total cost by clinic (CSV)
+    access_url: https://trtcompare.co/data/trt-first-year-cost.csv
+  - name: Combined dataset with schema (JSON)
+    access_url: https://trtcompare.co/data/trt-clinic-prices.json
+  - name: Clinic review composition (CSV)
+    access_url: https://trtcompare.co/data/trt-clinic-reviews.csv
+references:
+  - title: TRTcompare Open Dataset and Methodology
+    reference: https://trtcompare.co/data
+  - title: Zenodo Archive (DOI 10.5281/zenodo.24547739)
+    reference: https://zenodo.org/records/24547739
+  - title: GitHub Mirror
+    reference: https://github.com/founden-bot/trt-clinic-prices
