@@ -27,8 +27,10 @@ sources:
     access_url: https://github.com/founden-bot/trt-clinic-prices
   - name: Zenodo archive (DOI 10.5281/zenodo.24841616)
     access_url: https://zenodo.org/records/24841616
-  - name: Live JSON API
-    access_url: https://trtcompare.co/api/v1/prices?drug=testosterone
+  - name: Direct CSV download
+    access_url: https://trtcompare.co/data/trt-clinic-prices.csv
+  - name: Direct JSON download
+    access_url: https://trtcompare.co/data/trt-clinic-prices.json
 references:
   - title: TRTcompare.co Open Data & Methodology
     reference: https://trtcompare.co/data
