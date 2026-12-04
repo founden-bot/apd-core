@@ -1,0 +1,34 @@
+title: US Online TRT Clinic Cash Prices (TRTcompare.co)
+homepage: https://trtcompare.co/data
+category: Healthcare
+description: Verified cash-pay prices, membership fees, lab panel fees, and first-year total costs across 40+ US online testosterone replacement therapy (TRT) and enclomiphene telehealth clinics. Every price is taken directly from each clinic's own published pricing page and dated, with source URLs, billing term lengths (1, 3, 6, and 12 months), formulations (injectable testosterone cypionate, topical cream/gel, oral enclomiphene), and separate vs included lab costs. Updated regularly in CSV and JSON formats under CC BY 4.0.
+version: 2026.12.04
+keywords: trt, testosterone, enclomiphene, telehealth, healthcare pricing, cash pay, medical costs, mens health, clinics, united states
+image:
+temporal: 2026
+spatial: United States
+access_level: public
+copyrights: TRTcompare.co
+accrual_periodicity: monthly
+specification: https://trtcompare.co/openapi.json
+data_quality: true
+data_dictionary: https://trtcompare.co/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: TRTcompare.co
+    web: https://trtcompare.co
+organization:
+  - name: TRTcompare.co
+    web: https://trtcompare.co
+issued_time: 2026.12
+sources:
+  - name: JSON dataset (GitHub)
+    access_url: https://github.com/founden-bot/trt-clinic-prices
+  - name: Zenodo archive (DOI 10.5281/zenodo.24839207)
+    access_url: https://zenodo.org/records/24839207
+  - name: Live JSON API
+    access_url: https://trtcompare.co/api/v1/prices
+references:
+  - title: TRTcompare.co Open Data & Methodology
+    reference: https://trtcompare.co/data
