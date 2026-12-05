@@ -1,0 +1,34 @@
+title: GLPcompare US GLP-1 Cash Prices and Insurance Coverage Index
+homepage: https://glpcompare.co/data
+category: Healthcare
+description: Sourced US self-pay cash prices for FDA-approved and compounded GLP-1 medications (Wegovy, Zepbound, Ozempic, Mounjaro, Foundayo, semaglutide, and tirzepatide) across 530+ telehealth clinics, pharmacies, and manufacturer direct programs. Every record is normalized to a 30-day equivalent cost with check dates, source URLs, plan terms, membership fees, and US state availability, alongside Medicare, Medicaid, and commercial insurer coverage rules. Updated weekly under CC-BY-4.0 for patients, health economists, and researchers.
+version: 1.0
+keywords: glp-1, semaglutide, tirzepatide, wegovy, zepbound, ozempic, mounjaro, healthcare pricing, drug prices, telehealth, medicare, medicaid
+image:
+temporal: 2026
+spatial: USA
+access_level: public
+copyrights: GLPcompare
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://glpcompare.co/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: GLPcompare
+    web: https://glpcompare.co
+organization:
+  - name: GLPcompare
+    web: https://glpcompare.co
+issued_time: 2026.12
+sources:
+  - name: CSV price index download
+    access_url: https://glpcompare.co/data/glp1-price-index.csv
+  - name: Zenodo archived dataset (DOI)
+    access_url: https://zenodo.org/records/24850865
+  - name: Hugging Face dataset mirror
+    access_url: https://huggingface.co/datasets/glpcompare/glp1-cash-prices
+references:
+  - title: GLPcompare Open Data & Methodology
+    reference: https://glpcompare.co/data
