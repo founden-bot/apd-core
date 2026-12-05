@@ -1,0 +1,39 @@
+---
+title: US Online TRT Clinic Cash Prices (testosterone and enclomiphene)
+homepage: https://trtcompare.co/data
+category: Healthcare
+description: Verified self-pay cash prices published by 46 US online testosterone replacement therapy (TRT) and enclomiphene clinics. Covers testosterone cypionate injections, testosterone cream, oral testosterone capsules (Kyzatrex), compounded enclomiphene, clomiphene, hCG, and anastrozole. Includes three open tables: every clinic price quote with plan length, membership fees, check date, and source URL (87 rows); full first-year all-in TRT cost rankings across 38 clinics including labs and memberships; and Trustpilot review composition and complaint themes. Re-verified continuously with archived Zenodo snapshots.
+version: "2026-12"
+keywords: TRT, testosterone replacement therapy, testosterone cypionate, enclomiphene, Kyzatrex, telehealth, clinic prices, cash prices, healthcare pricing, HSA, FSA, United States, CSV, JSON
+image:
+temporal: Monthly snapshots from November 2026 onward (current: December 2026); live tables updated continuously
+spatial: United States
+access_level: public
+copyrights: Prices as published by each clinic on its own website; compiled by TRTcompare.co
+accrual_periodicity: continuous updates with archived Zenodo snapshots
+specification: CSV (UTF-8) and JSON with column documentation at https://trtcompare.co/data
+data_quality: true
+data_dictionary: https://github.com/founden-bot/trt-clinic-prices
+language: en
+license: CC BY 4.0
+publisher:
+  - name: TRTcompare.co
+    web: https://trtcompare.co
+organization:
+  - name: TRTcompare.co
+    web: https://trtcompare.co
+issued_time: "2026-11-26"
+sources:
+  - name: Live clinic prices CSV (87 quotes across US online TRT clinics)
+    access_url: https://trtcompare.co/data/trt-clinic-prices.csv
+  - name: First-year all-in TRT clinic cost CSV (38 ranked clinics, labs and memberships included)
+    access_url: https://trtcompare.co/data/trt-first-year-cost.csv
+  - name: Archived snapshot on Zenodo (DOI 10.5281/zenodo.24547739)
+    access_url: https://zenodo.org/records/24547739
+  - name: Live public JSON API (no auth required)
+    access_url: https://trtcompare.co/api/v1/clinics?limit=50
+references:
+  - title: "TRTcompare.co Open Data & CSV Downloads"
+    reference: https://trtcompare.co/data
+  - title: "Methodology: How TRT Clinic Prices and First-Year Costs Are Calculated"
+    reference: https://trtcompare.co/methodology
