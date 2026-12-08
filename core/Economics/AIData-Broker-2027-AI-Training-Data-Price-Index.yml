@@ -1,0 +1,36 @@
+---
+title: AIData.Broker 2027 AI Training Data Licensing Price Index (Aggregate)
+homepage: https://github.com/founden-bot/aidata-broker-2027-price-index
+category: Economics
+description: Anonymized, aggregate commercial AI training data licensing benchmarks across non-clinical modalities (company records, source code, video, audio/speech, images, text, environments, and graded tasks) and company headcount bands. Derived from sourced public deals, court records, buyer rate cards, and aggregate opted-in company valuations with zero individual company records exposed. Available in CSV and JSON under CC BY 4.0 and mirrored on Kaggle.
+version: 2027.1.0
+keywords: AI training data, data licensing prices, LLM training data, dataset valuation, AI economics, price index, open data
+temporal: 2026-2027
+spatial: US, UK, EU, Global (USD)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/founden-bot/aidata-broker-2027-price-index/blob/main/README.md
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: AIData.Broker
+    web: https://aidata.broker/
+organization:
+  - name: AIData.Broker (O-mega Enterprise, Inc.)
+    web: https://aidata.broker/
+issued_time: 2026.12
+sources:
+  - name: 2027 Aggregate Price Index CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/founden-bot/aidata-broker-2027-price-index/main/index.csv
+  - name: 2027 Aggregate Price Index JSON (GitHub)
+    access_url: https://raw.githubusercontent.com/founden-bot/aidata-broker-2027-price-index/main/index.json
+  - name: 2027 Aggregate Price Index Kaggle Dataset
+    access_url: https://www.kaggle.com/datasets/aidatabroker/aidata-broker-2027-ai-training-data-price-index
+references:
+  - title: Live AI training data prices board and methodology
+    reference: https://aidata.broker/prices
+  - title: Read-only MCP server for AI market rates and buyer terms
+    reference: https://aidata.broker/mcp-server
