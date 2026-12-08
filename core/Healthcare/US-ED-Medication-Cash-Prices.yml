@@ -1,0 +1,39 @@
+---
+title: US Erectile Dysfunction Medication Cash Prices (EDmedPrices.com)
+homepage: https://edmedprices.com/data
+category: Healthcare
+description: Structured US cash prices for prescription erectile dysfunction medications (sildenafil, tadalafil, daily tadalafil, vardenafil, avanafil, brand Viagra and Cialis, and compounded combinations) across 30+ online telehealth clinics and retail cash pharmacies. Every row carries per-dose and monthly cash pricing, exact source URL, FDA approval status, and source read date, published under CC BY 4.0 as CSV and JSON.
+version: 2026.12
+keywords: erectile dysfunction, sildenafil, tadalafil, Viagra, Cialis, prescription drug prices, telehealth, cash pharmacy, US healthcare pricing
+image:
+temporal: 2026-11/2026-12
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://edmedprices.com/openapi.json
+data_quality: true
+data_dictionary: https://github.com/founden-bot/us-ed-medication-prices/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: EDmedPrices.com
+    web: https://edmedprices.com/
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://edmedprices.com/about
+issued_time: 2026-12-08
+sources:
+  - name: CSV download
+    access_url: https://edmedprices.com/data/ed-cash-prices.csv
+  - name: JSON download
+    access_url: https://edmedprices.com/data/ed-cash-prices.json
+  - name: Zenodo archive (DOI 10.5281/zenodo.24855189)
+    access_url: https://zenodo.org/records/24855189
+  - name: GitHub mirror
+    access_url: https://github.com/founden-bot/us-ed-medication-prices
+references:
+  - title: EDmedPrices.com open dataset documentation
+    reference: https://edmedprices.com/data
+  - title: Pricing verification methodology
+    reference: https://edmedprices.com/methodology
