@@ -1,0 +1,37 @@
+---
+title: Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset
+homepage: https://farout.now/data
+category: GIS
+description: Verified CC BY 4.0 open dataset covering 170 multi-day expedition routes (elevation in metres, distance in km, permit rules, operator counts, best season windows) and 661 global adventure experiences across 92 countries with WGS84 coordinates, gateway airports, original quoted prices, and approximate EUR conversions.
+version: '2027.1.0'
+keywords: expeditions, trekking, mountaineering, travel-costs, permits, seasonality, geojson, adventure-travel, tourism, open-data, csv
+image:
+temporal: '2026-2027 verified season schedules'
+spatial: Global (92 countries across Himalayas, East Africa, Andes, Patagonia, European Alps, Iceland, Antarctica, Arctic, and Oceans)
+access_level: public
+copyrights: Creative Commons Attribution 4.0 International (CC BY 4.0) by Far Out (https://farout.now).
+accrual_periodicity: monthly
+specification: https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/datapackage.json
+data_quality: true
+data_dictionary: https://github.com/founden-bot/farout-expedition-cost-dataset-2027/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher: Far Out
+organization: Far Out
+issued_time: '2026-12-13'
+sources:
+  - name: 170 Multi-Day Expedition Routes (Cost, Permits, High Points, Best Months) CSV
+    access_url: https://github.com/founden-bot/farout-expedition-cost-dataset-2027/releases/download/v2027.1.0/expedition-routes-2027.csv
+  - name: 661 Global Adventure Experiences Catalogue CSV
+    access_url: https://github.com/founden-bot/farout-expedition-cost-dataset-2027/releases/download/v2027.1.0/experiences-catalogue-2027.csv
+  - name: 661 Global Adventure Experiences GeoJSON (WGS84)
+    access_url: https://github.com/founden-bot/farout-expedition-cost-dataset-2027/releases/download/v2027.1.0/experiences-2027.geojson
+  - name: Live JSON and CSV API Endpoint
+    access_url: https://farout.now/api/dataset
+references:
+  - title: Dataset Repository and Documentation
+    reference: https://github.com/founden-bot/farout-expedition-cost-dataset-2027
+  - title: Static Schema.org Dataset Portal
+    reference: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/
+  - title: Live Interactive Catalogue and Methodology
+    reference: https://farout.now/methodology
