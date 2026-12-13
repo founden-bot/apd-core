@@ -1,0 +1,31 @@
+---
+title: US Air Conditioner & Heat Pump BTU, SEER2 & Price Dataset (compare.ac)
+homepage: https://github.com/founden-bot/us-hvac-rebates-btu-dehumidifier-dataset-2027/tree/main/us-air-conditioners-btu-seer2-2026
+category: Energy
+description: Verified open dataset of 423 US air conditioners and heat pumps across 33 brands (window, through-the-wall, PTAC, portable, and ductless mini-split), with DOE/ENERGY STAR ratings (BTU, SACC, CEER, SEER2, EER2, HSPF2, 5F/17F cold-climate heating output and COP), verified indoor noise dB, power draw, annual cooling kWh/cost, CPSC recall flag, and daily tracked US store prices.
+version: "2026-12-13"
+keywords: air conditioners, heat pumps, mini split, hvac, btu, seer2, ceer, hspf2, energy star, energy efficiency, prices, open data
+image:
+temporal: 2026
+spatial: United States
+access_level: public
+copyrights: compare.ac (CC BY 4.0)
+accrual_periodicity: daily
+specification: https://github.com/founden-bot/us-hvac-rebates-btu-dehumidifier-dataset-2027/blob/main/us-air-conditioners-btu-seer2-2026/datapackage.json
+data_quality: true
+data_dictionary: https://github.com/founden-bot/us-hvac-rebates-btu-dehumidifier-dataset-2027/blob/main/us-air-conditioners-btu-seer2-2026/README.md
+language: en
+license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+publisher:
+  - name: compare.ac
+    web: https://compare.ac/data
+organization:
+  - name: compare.ac
+    web: https://compare.ac
+issued_time: 2026.12
+sources:
+  - name: compare.ac Open Data (CSV & JSON)
+    access_url: https://github.com/founden-bot/us-hvac-rebates-btu-dehumidifier-dataset-2027/releases/tag/v2026.12.13
+references:
+  - title: compare.ac comparison methodology
+    reference: https://compare.ac/methodology
