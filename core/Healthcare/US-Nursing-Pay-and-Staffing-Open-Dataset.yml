@@ -1,0 +1,40 @@
+title: US Nursing Pay, Travel Nurse Weekly Rates, Licensure Compact & Hospital Hiring Open Dataset
+homepage: https://nursingjobs.now/data
+category: Healthcare
+description: Nightly-refreshed US nursing workforce and posted pay transparency dataset covering 136,000+ active nursing openings across 2,165+ US hospitals, health systems, and staffing agencies. Includes 51-state/DC and 31-specialty travel nurse gross weekly pay benchmarks (median and interquartile range across 9,600+ live assignments), employer-posted hourly pay bands by nursing license track, CMS FY 2027 hospital RN/LPN/CNA hourly wages across 2,877 acute-care hospitals, and 40-state Nurse Licensure Compact (eNLC) enactment data. Available as keyless JSON/CSV endpoints, GitHub CSVs, and a permanent Zenodo DOI archive under CC BY 4.0.
+version: 1.0
+keywords: nursing, travel nurse pay, healthcare jobs, hospital wages, salary transparency, enlc compact, us healthcare workforce
+image:
+temporal: 2026
+spatial: United States
+access_level: public
+copyrights: NursingJobs.Now (O-mega Enterprise, Inc.)
+accrual_periodicity: daily
+specification: https://nursingjobs.now/openapi.yaml
+data_quality: true
+data_dictionary: https://nursingjobs.now/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: NursingJobs.Now
+    web: https://nursingjobs.now
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://nursingjobs.now
+issued_time: 2026.12
+sources:
+  - name: Zenodo permanent archive (DOI 10.5281/zenodo.25371233)
+    access_url: https://doi.org/10.5281/zenodo.25371233
+  - name: Travel nurse weekly pay JSON (updated nightly)
+    access_url: https://nursingjobs.now/travel-nurse-pay.json
+  - name: Posted hourly nursing pay CSV (updated nightly)
+    access_url: https://nursingjobs.now/pay.csv
+  - name: Open US nursing jobs by track and employer JSON
+    access_url: https://nursingjobs.now/roles.json
+  - name: GitHub CSV repository
+    access_url: https://github.com/founden-bot/us-nursing-pay-and-staffing-data
+references:
+  - title: NursingJobs.Now Open Data & Schema Reference
+    reference: https://nursingjobs.now/data
+  - title: Zenodo Record 25371233
+    reference: https://zenodo.org/records/25371233
