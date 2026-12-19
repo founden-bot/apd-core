@@ -1,0 +1,27 @@
+---
+title: US Healthcare Posted Pay & Clinical Hiring Dataset (CareJobs.Now)
+homepage: https://carejobs.now/healthcare-pay-report
+category: Healthcare
+description: Weekly-refreshed CC BY 4.0 open dataset of employer-posted hourly wages and hiring volumes across 649,000+ live US nursing, LPN, travel nurse, nurse practitioner, physician assistant, therapy, imaging, and pharmacy job postings from nearly 10,000 US hospitals, health systems, and clinics, benchmarked against BLS May 2025 OEWS medians.
+version: 1.0
+keywords: healthcare, nursing, salaries, wages, employment, hospitals, united-states, bls
+temporal: 2026-present
+copyrights: CC BY 4.0
+accrual_periodicity: Weekly
+specification: CSV, JSON
+data_dictionary: https://huggingface.co/datasets/CareJobsNow/us-healthcare-posted-pay
+language: en
+publisher:
+  - name: CareJobs.Now
+    web: https://carejobs.now
+organization:
+  - name: CareJobs.Now
+    web: https://carejobs.now
+sources:
+  - name: Zenodo Archival Release (DOI 10.5281/zenodo.25401542)
+    access_url: https://zenodo.org/record/25401542
+  - name: Hugging Face Dataset
+    access_url: https://huggingface.co/datasets/CareJobsNow/us-healthcare-posted-pay
+references:
+  - title: CareJobs.Now Live US Healthcare Pay Benchmarks
+    reference: https://carejobs.now/healthcare-pay-report
