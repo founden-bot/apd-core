@@ -1,0 +1,40 @@
+---
+title: Longevity Review US and UK Cash-Pay Blood Panel and Telehealth Price Index
+homepage: https://longevityfrontier.co/labs/compare
+category: Healthcare
+description: Verified January 2027 cash-pay prices, draw fees, promo discounts, 50-state direct-access lab eligibility (including NY, NJ, and RI rules), and human clinical evidence grades (G1 to G7) across 62 US and UK self-order blood-test labs, biological-age epigenetic and blood-clock tests, and longevity telehealth clinics (GLP-1, NAD+, sermorelin, TRT, and menopause HRT). Every listed price is source-checked from live public checkout pages and accompanied by machine-readable JSON, CSV, and ARFF downloads plus a free remote OpenAPI/MCP endpoint.
+version: "2027.01"
+keywords: healthcare prices, blood tests, biomarkers, longevity, biological age, phenoage, telehealth, lab pricing, price transparency, preventative health
+image:
+temporal: 2026/2027
+spatial: United States, United Kingdom, European Union
+access_level: public
+copyrights: CC BY 4.0; open for reuse with attribution to Longevity Review.
+accrual_periodicity: monthly
+specification: https://longevityfrontier.co/openapi.json
+data_quality: true
+data_dictionary: https://raw.githubusercontent.com/founden-bot/longevity-blood-test-prices/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Longevity Review
+    web: https://longevityfrontier.co
+organization:
+  - name: Longevity Review
+    web: https://longevityfrontier.co
+issued_time: "2026-12-19"
+sources:
+  - name: CERN Zenodo archival dataset (CSV and JSON, DOI 10.5281/zenodo.25409271)
+    access_url: https://zenodo.org/records/25409271
+  - name: Live machine-readable JSON price index
+    access_url: https://longevityfrontier.co/data/longevity-prices.json
+  - name: OpenML dataset #48348 (ARFF)
+    access_url: https://www.openml.org/d/48348
+  - name: Internet Archive mirror
+    access_url: https://archive.org/details/longevity-review-january-2027-62-provider-benchmark
+references:
+  - title: Evidence grading and price-verification methodology
+    reference: https://longevityfrontier.co/methodology
+  - title: Open-data GitHub repository and release archive
+    reference: https://github.com/founden-bot/longevity-blood-test-prices
+---
