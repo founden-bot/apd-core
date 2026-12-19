@@ -1,0 +1,44 @@
+title: US & UK Hair-Loss Treatment Cash Prices, Refill Schedules, FDA 510(k) Laser Caps & Diagnostic Blood Panels (2027)
+homepage: https://hairlosscompare.com/data
+category: Healthcare
+description: Verified self-pay cash price dataset for US and UK online hair-loss treatments published by HairLossCompare.com. Covers 229+ dated US telehealth and pharmacy prices (finasteride, oral and topical minoxidil, dutasteride, spironolactone, compounded combos across Hims, Ro, Keeps, HealthRX, Happy Head, Dermful, Strut Health, Maximus, and others), 168 subscription refill and 12-month billing schedules, 51 hair-loss diagnostic blood panels (ferritin, thyroid, DHT, vitamin D), 31 FDA 510(k) cleared at-home laser caps, 92 US/UK/Turkey hair transplant clinic prices, and GPhC-regulated UK online clinic prices in GBP. Every row quotes the provider's own published pricing words, source URL, and UTC verification date. Available as CSV, JSON, Zenodo DOI, and read-only MCP/OpenAPI endpoints under CC BY 4.0.
+version: 1.8
+keywords: hair loss, finasteride, minoxidil, oral minoxidil, dutasteride, spironolactone, telehealth prices, healthcare pricing, fda 510k, laser cap, blood tests, ferritin, uk pharmacy, gphc, cash prices
+image:
+temporal: 2026-2027
+spatial: United States, United Kingdom, Turkey
+access_level: public
+copyrights: HairLossCompare.com
+accrual_periodicity: weekly
+specification: https://hairlosscompare.com/openapi.json
+data_quality: true
+data_dictionary: https://hairlosscompare.com/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: HairLossCompare.com
+    web: https://hairlosscompare.com
+organization:
+  - name: HairLossCompare.com
+    web: https://hairlosscompare.com
+issued_time: 2026.12
+sources:
+  - name: US telehealth & pharmacy cash prices (CSV)
+    access_url: https://hairlosscompare.com/data/hair-loss-prices.csv
+  - name: US telehealth & pharmacy cash prices (JSON)
+    access_url: https://hairlosscompare.com/data/hair-loss-prices.json
+  - name: 12-month refill & billing schedules (CSV)
+    access_url: https://hairlosscompare.com/data/hair-loss-plan-costs.csv
+  - name: 2027 annual cost benchmark (CSV)
+    access_url: https://hairlosscompare.com/data/2027-annual-costs.csv
+  - name: Hair-loss blood test panels (CSV)
+    access_url: https://hairlosscompare.com/data/hair-loss-blood-tests.csv
+  - name: FDA 510(k) laser caps & devices (CSV)
+    access_url: https://hairlosscompare.com/data/hair-loss-devices.csv
+  - name: Zenodo archive (Concept DOI)
+    access_url: https://doi.org/10.5281/zenodo.24548073
+references:
+  - title: HairLossCompare Open Data & Methodology
+    reference: https://hairlosscompare.com/data
+  - title: UK Hair-Loss Telehealth & Online Pharmacy Prices (GBP)
+    reference: https://hairlosscompare.com/uk
