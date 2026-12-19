@@ -1,0 +1,37 @@
+---
+title: AI Layoffs Register and US WARN Layoff Notices
+homepage: https://ailayoffs.org/data
+category: Economics
+description: Primary-source-verified register of corporate job cuts linked to AI (with employer statements, headcounts, sectors, and evidence tiers under CC BY 4.0) alongside daily-updated US WARN Act layoff and facility closure filings across 43 US states and DC. Available via live keyless JSON/CSV endpoints, a remote MCP server, and OpenAPI 3.1.
+version: 2.0
+keywords: layoffs, WARN Act, labor market, artificial intelligence, workforce, employment, job cuts, economics
+image:
+temporal: 2023-2026
+spatial: Global and United States (43 states and DC)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification: https://ailayoffs.org/api/v1/openapi.json
+data_quality: true
+data_dictionary: https://ailayoffs.org/data/dictionary
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: AI Layoffs
+    web: https://ailayoffs.org/
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://ailayoffs.org/
+issued_time: 2026.12
+sources:
+  - name: AI Layoffs Register (CSV)
+    access_url: https://ailayoffs.org/api/register.csv
+  - name: AI Layoffs Live Index and Register (JSON)
+    access_url: https://ailayoffs.org/api/index
+  - name: US WARN Notices Search (JSON)
+    access_url: https://ailayoffs.org/api/warn/search?q=amazon
+references:
+  - title: Methodology and Inclusion Criteria - AI Layoffs
+    reference: https://ailayoffs.org/methodology
+  - title: US WARN Notices Database
+    reference: https://ailayoffs.org/warn-notices
