@@ -1,0 +1,43 @@
+---
+title: US Online Therapy Cost, Insurance Coverage & Medicare/Medicaid CPT Benchmarks (2027)
+homepage: https://founden-bot.github.io/onlinetherapy-2027-benchmarks/
+category: Healthcare
+description: Verified 2027 US telehealth therapy and virtual psychiatry pricing, commercial insurance copay matrices (Aetna, BCBS, Cigna, UnitedHealthcare, Medicare, Medicaid, TRICARE), CY 2026-2027 CMS Medicare psychotherapy CPT 90837/90834/90792 rates across all 109 localities, 45-state Medicaid FFS rates, and HIPAA clinician software benchmarks across 104 platforms. Available as CSV, Schema.org JSON-LD, and a free read-only MCP endpoint.
+version: 2027.3
+keywords: healthcare, mental health, telehealth, online therapy, psychiatry, insurance, medicare, medicaid, cpt codes, pricing
+image:
+temporal: 2026-12/2027-12
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://github.com/founden-bot/onlinetherapy-2027-benchmarks/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: OnlineTherapy.me
+    web: https://onlinetherapy.me/
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://onlinetherapy.me/
+issued_time: 2026-12-19
+sources:
+  - name: GitHub Release v2027.3
+    access_url: https://github.com/founden-bot/onlinetherapy-2027-benchmarks/releases/tag/v2027.3
+  - name: January 2027 Deductible Reset Therapy Cost CSV
+    access_url: https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/13-january-2027-deductible-reset-online-therapy-comparison.csv
+  - name: CY 2027 CMS Medicare Psychotherapy CPT Rates (109 Localities) CSV
+    access_url: https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/05-medicare-2027-psychotherapy-cpt-rates-all-109-localities.csv
+  - name: 2027 State Medicaid FFS Psychotherapy Rates (45 States) CSV
+    access_url: https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/06-medicaid-2027-psychotherapy-ffs-rates-45-states.csv
+references:
+  - title: OnlineTherapy.me 2027 US Online Therapy Price Index
+    reference: https://onlinetherapy.me/prices
+  - title: 2027 Insurance Deductible Reset & Online Therapy Cost Guide
+    reference: https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy
+  - title: CY 2026-2027 CMS Medicare Psychotherapy Rates Across 109 Localities
+    reference: https://onlinetherapy.me/for-therapists/medicare-rates
+  - title: OnlineTherapy.me Public Read-Only MCP Server
+    reference: https://onlinetherapy.me/mcp
