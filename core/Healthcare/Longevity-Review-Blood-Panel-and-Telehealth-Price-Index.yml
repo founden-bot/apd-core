@@ -28,6 +28,8 @@ sources:
     access_url: https://zenodo.org/records/25409271
   - name: Live machine-readable JSON price index
     access_url: https://longevityfrontier.co/data/longevity-prices.json
+  - name: Hugging Face dataset card (CC BY 4.0)
+    access_url: https://huggingface.co/datasets/longevityreview/january-2027-longevity-blood-panel-telehealth-benchmark
   - name: OpenML dataset #48348 (ARFF)
     access_url: https://www.openml.org/d/48348
   - name: Internet Archive mirror
