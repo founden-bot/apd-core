@@ -1,0 +1,21 @@
+---
+title: BuyMacbook.co Multi-Country MacBook Street Price Index
+homepage: https://buymacbook.co/data
+category: Economics
+description: An open dataset tracking daily live in-stock street prices for Apple MacBook Air (M1-M5), MacBook Pro (M1-M6), MacBook Neo (A18 Pro), and Mac mini configurations across 13 countries (US, UK, DE, FR, NL, BE, ES, IT, AT, CA, AU, IE, CH). Separates new, certified refurbished, and used listings across verified retailers with official Apple MSRP comparisons, return windows, and warranties. Delivered as CC BY 4.0 CSV snapshots, JSON endpoints (/ways-to-buy.json, /api/deals/holiday), OpenAPI 3.1 spec (/openapi.json), RSS 2.0 feed (/feeds/deals.xml), and a keyless Streamable HTTP MCP server (/api/mcp).
+version: 1.5
+keywords: apple, macbook, consumer electronics, hardware pricing, price index, retail prices, refurbished electronics, cross-country price parity, open data, mcp
+image:
+temporal: 2026-2027
+spatial: US, GB, DE, FR, NL, BE, ES, IT, AT, CA, AU, IE, CH
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: daily
+specification: https://buymacbook.co/openapi.json
+data_quality: true
+data_dictionary: https://buymacbook.co/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: BuyMacbook.co
+    web: https://buymacbook.co/
