@@ -1,0 +1,39 @@
+---
+title: AI Layoffs Register and US WARN Act Notices
+homepage: https://ailayoffs.org/data
+category: Economics
+description: Open, source-cited register of AI-linked layoffs since 2023 (432 events across 349 employers, each graded by attribution and evidence tier with primary filing or news citations), a live 0-100 AI Layoffs Index, and upcoming US WARN Act statutory layoff and closure notices across 44 states and Washington, D.C. Available as CSV, JSON API, RSS 2.0 feed, and keyless remote MCP server.
+version: 1.37
+keywords: artificial intelligence, layoffs, WARN Act, labor economics, employment, workforce, job cuts, automation, restructuring
+image:
+temporal: 2023-2027
+spatial: United States, Global
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://ailayoffs.org/data/dictionary
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: AI Layoffs
+    web: https://ailayoffs.org/
+organization:
+  - name: AI Layoffs
+    web: https://ailayoffs.org/
+issued_time: 2026.12
+sources:
+  - name: AI Layoffs Register (CSV)
+    access_url: https://ailayoffs.org/api/register.csv
+  - name: AI Layoffs Index and Register (JSON)
+    access_url: https://ailayoffs.org/api/index
+  - name: Upcoming US WARN Act Layoffs 2027 Snapshot (Hugging Face CC-BY-4.0)
+    access_url: https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
+  - name: Latest US WARN Act Filings (RSS 2.0)
+    access_url: https://ailayoffs.org/warn-notices/feed.xml
+references:
+  - title: AI Layoffs Methodology and Evidence Tiers
+    reference: https://ailayoffs.org/methodology
+  - title: Zenodo Archival DOI (AI Layoffs Register)
+    reference: https://doi.org/10.5281/zenodo.22759361
