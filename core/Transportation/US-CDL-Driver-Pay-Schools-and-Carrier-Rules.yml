@@ -1,0 +1,33 @@
+---
+title: US CDL Driver Pay, FMCSA Schools and Second-Chance Carrier Rules
+homepage: https://cdljobs.now/cdl-benchmarks-2027
+category: Transportation
+description: Open CC-BY-4.0 US commercial trucking datasets compiled from live carrier postings and official registries: 51-state CDL driver posted pay benchmarks, 15 US freight corridors, endorsement and owner-operator cost tables, 4,369 FMCSA Training Provider Registry CDL school locations, and 71 US motor carriers quoted verbatim on SAP return-to-duty, DUI, felony, and accident hiring policies.
+version: 1
+keywords: CDL,trucking,transportation,freight,FMCSA,wages,labor market,CSV,JSON,open data
+image:
+temporal: 2026-present
+spatial: United States (50 states and District of Columbia)
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification: https://github.com/founden-bot/us-cdl-study-and-pay-guide
+data_quality: true
+data_dictionary: https://github.com/founden-bot/us-cdl-study-and-pay-guide/blob/main/README.md
+language: en
+license: CC-BY-4.0
+publisher: O-mega Enterprise, Inc.
+organization:
+  - name: CDLJobs.Now
+    web: https://cdljobs.now/
+issued_time: 2026-12-24
+sources:
+  - name: GitHub CSV and JSON tables (pay, schools, and 71-carrier hiring rules)
+    access_url: https://github.com/founden-bot/us-cdl-study-and-pay-guide
+  - name: Zenodo archive of US CDL pay, bonus, endorsement and training benchmarks
+    access_url: https://doi.org/10.5281/zenodo.25143943
+  - name: Zenodo archive of 4,369 FMCSA CDL schools and researched tuition
+    access_url: https://doi.org/10.5281/zenodo.25421575
+references:
+  - title: Live daily-verified 71-carrier second-chance and SAP hiring rules hub
+    reference: https://cdljobs.now/second-chance-trucking-companies
