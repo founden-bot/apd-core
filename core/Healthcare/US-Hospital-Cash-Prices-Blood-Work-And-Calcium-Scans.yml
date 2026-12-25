@@ -38,3 +38,7 @@ references:
     reference: https://longevityfrontier.co/labs/blood-work-cost
   - title: Internet Archive Snapshot (December 2026)
     reference: https://archive.org/details/us-hospital-cash-prices-blood-work-calcium-scan-2026
+  - title: Kaggle Dataset Mirror (CC BY 4.0)
+    reference: https://www.kaggle.com/datasets/longevityreview/us-hospital-cash-prices-blood-and-calcium-2026
+  - title: Hugging Face Dataset Mirror (CC BY 4.0)
+    reference: https://huggingface.co/datasets/longevityreview/us-hospital-cash-prices-blood-work-calcium-scan-2026
