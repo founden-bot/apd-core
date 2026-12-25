@@ -1,0 +1,40 @@
+title: US Hospital Cash Prices for Blood Work and Coronary Calcium Scans (45 CFR 180)
+homepage: https://longevityfrontier.co/labs/coronary-calcium-scan-cost
+category: Healthcare
+description: Open CSV dataset of discounted cash prices parsed from federal 45 CFR 180 US hospital machine-readable price transparency files (December 2026), paired with self-order US clinical lab prices and Medicare/private-insurer laboratory payments. Covers coronary artery calcium (CAC) heart scan cash prices across 176 US hospitals in 32 cities ($49 to $5,147, $199 median), cash prices for 12 routine blood tests across 218 US hospitals in 29 cities, and 920 self-order prices across 68 blood tests at 12 US sellers (Quest, Labcorp, BioReference) beside CMS Clinical Laboratory Fee Schedule and private-insurer PAMA medians. Direct CSV downloads with source hospital price-page URLs, CC BY 4.0.
+version: 1.0
+keywords: healthcare, hospital price transparency, 45 cfr 180, coronary calcium scan, blood test prices, medicare, clinical laboratory, healthcare costs, united states
+image:
+temporal: 2026
+spatial: USA
+access_level: public
+copyrights: Longevity Review
+accrual_periodicity: monthly
+specification:
+data_quality: false
+data_dictionary: https://github.com/founden-bot/longevity-blood-test-prices
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Longevity Review
+    web: https://longevityfrontier.co
+organization:
+  - name: Longevity Review
+    web: https://longevityfrontier.co
+issued_time: 2026.12
+sources:
+  - name: Hospital Coronary Calcium Scan Cash Prices CSV (176 US hospitals, 32 cities)
+    access_url: https://longevityfrontier.co/data/hospital-calcium-scan-prices.csv
+  - name: Hospital Blood Work Cash Prices CSV (218 US hospitals, 29 cities)
+    access_url: https://longevityfrontier.co/data/hospital-blood-test-prices.csv
+  - name: Self-Order US Blood Test Prices CSV (68 tests, 12 sellers, 920 prices)
+    access_url: https://longevityfrontier.co/labs/tests/prices.csv
+  - name: GitHub Open Dataset Repository
+    access_url: https://github.com/founden-bot/longevity-blood-test-prices
+references:
+  - title: Hospital Coronary Calcium Scan Cash Prices by City
+    reference: https://longevityfrontier.co/labs/coronary-calcium-scan-cost
+  - title: Hospital Blood Work Cash Prices by City
+    reference: https://longevityfrontier.co/labs/blood-work-cost
+  - title: Internet Archive Snapshot (December 2026)
+    reference: https://archive.org/details/us-hospital-cash-prices-blood-work-calcium-scan-2026
