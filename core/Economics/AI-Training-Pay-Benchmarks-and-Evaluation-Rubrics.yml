@@ -1,0 +1,41 @@
+---
+title: AI Training Hourly Pay Benchmarks and Open Specialist Evaluation Rubrics
+homepage: https://github.com/founden-bot/ai-training-jobs-pay-data
+category: Economics
+description: Open CC BY 4.0 labor-market dataset tracking live advertised hourly pay rates across 52 specialist professions (medicine, law, finance, software engineering, STEM PhDs, and multilingual evaluation) across 4,100+ open remote AI-training and RLHF contracts, refreshed hourly from tracked job boards where at least three distinct platforms state a rate. Also includes weighted specialist AI evaluation rubrics (20 criteria across 5 tracks), historical snapshots, a zero-dependency Python CLI, and keyless JSON/CSV/MCP endpoints.
+version: 2026.12
+keywords: artificial intelligence, labor economics, rlhf, hourly pay, wages, benchmarks, evaluation rubrics, remote work, specialist labor, ai training
+image:
+temporal: 2026-present
+spatial: Global (US, UK, CA, EU, AU)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://aitraining.jobs/methodology
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: AITraining.jobs (O-mega Enterprise, Inc.)
+    web: https://aitraining.jobs/
+organization:
+  - name: AITraining.jobs
+    web: https://aitraining.jobs/
+issued_time: 2026.12
+sources:
+  - name: Live Specialist Pay Benchmarks (JSON)
+    access_url: https://aitraining.jobs/benchmarks.json
+  - name: Open Specialist Evaluation Rubrics (JSON)
+    access_url: https://aitraining.jobs/rubrics.json
+  - name: Live Pay Data (CSV)
+    access_url: https://aitraining.jobs/pay.csv
+  - name: GitHub Open Dataset & Python CLI
+    access_url: https://github.com/founden-bot/ai-training-jobs-pay-data
+references:
+  - title: Live Pay Benchmarks by Profession - AITraining.jobs
+    reference: https://aitraining.jobs/benchmarks
+  - title: Open AI Training Evaluation Rubrics - AITraining.jobs
+    reference: https://aitraining.jobs/rubrics
+  - title: OSF Archive (CC BY 4.0)
+    reference: https://osf.io/cy5nv/
