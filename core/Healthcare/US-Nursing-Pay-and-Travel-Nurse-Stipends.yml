@@ -1,0 +1,38 @@
+title: US Nursing Pay, Travel Nurse Stipends & Hospital Staffing Open Dataset
+homepage: https://nursingjobs.now/pay
+category: Healthcare
+description: Publicly reproducible US nursing workforce dataset combining live advertised RN, LPN/LVN, NP, and CNA wages from US health systems, weekly travel nurse compensation by state and specialty, FY2027 federal GSA tax-free housing and meal stipend caps, CMS nursing home staffing ratios, and state Nurse Licensure Compact (eNLC) rules. Refreshed continuously as open CSV and JSON tables with full source methodology.
+version: 1.0
+keywords: nursing, registered nurse, travel nurse, healthcare wages, hospital staffing, gsa per diem, cms staffing, bls oews, united states
+image:
+temporal: 2026-2027
+spatial: United States
+access_level: public
+copyrights: NursingJobs.Now (O-mega Enterprise, Inc.)
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://nursingjobs.now/methodology
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: NursingJobs.Now
+    web: https://nursingjobs.now
+organization:
+  - name: NursingJobs.Now
+    web: https://nursingjobs.now
+issued_time: 2026.12
+sources:
+  - name: gsa-winter-stipends-2027.csv
+    access_url: https://raw.githubusercontent.com/founden-bot/us-nursing-pay-and-staffing-data/main/data/gsa-winter-stipends-2027.csv
+  - name: nlc-compact-endorsement-2027.csv
+    access_url: https://raw.githubusercontent.com/founden-bot/us-nursing-pay-and-staffing-data/main/data/nlc-compact-endorsement-2027.csv
+  - name: nurse-compact-states.csv
+    access_url: https://raw.githubusercontent.com/founden-bot/us-nursing-pay-and-staffing-data/main/data/nurse-compact-states.csv
+  - name: nurse-externship-applications-2027.csv
+    access_url: https://raw.githubusercontent.com/founden-bot/us-nursing-pay-and-staffing-data/main/data/nurse-externship-applications-2027.csv
+references:
+  - title: Live US Travel Nurse Pay & FY2027 GSA Stipends by State
+    reference: https://nursingjobs.now/travel-nurse-pay
+  - title: US Nursing Pay Benchmarks & Methodology
+    reference: https://nursingjobs.now/methodology
