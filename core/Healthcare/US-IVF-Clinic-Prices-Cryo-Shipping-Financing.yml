@@ -1,0 +1,22 @@
+---
+title: US IVF Clinic Prices, Cryo-Shipping, Egg Freezing & Fertility Financing Benchmarks (2026-2027)
+homepage: https://github.com/founden-bot/us-ivf-clinic-quote-benchmarks
+category: Healthcare
+description: Primary-sourced, CC BY 4.0 open CSV benchmarks compiled by IVFcost.co covering 139 US fertility clinic IVF price lists (itemized across 13 cycle components), 114 US egg-freezing clinic prices, 141 US employer fertility benefit policies, 37 IVF medication cash prices, 11 cryogenic embryo-shipping couriers plus 15 clinic handling fee schedules, and 18 US IVF lenders with source URLs on every row.
+version: 2026.12
+keywords: healthcare, fertility, ivf, medical-pricing, egg-freezing, cryo-shipping
+image:
+language: en
+publisher:
+  - name: IVFcost.co (O-mega Enterprise, Inc.)
+    web: https://ivfcost.co/data
+sources:
+  - name: GitHub Open-Data Repository (CSVs & Methodology)
+    access_url: https://github.com/founden-bot/us-ivf-clinic-quote-benchmarks
+  - name: Zenodo Permanent Archive (DOI 10.5281/zenodo.25635349)
+    access_url: https://zenodo.org/records/25635349
+  - name: Interactive Clinic, Cryo-Shipping & Financing Benchmarks
+    access_url: https://ivfcost.co/embryo-shipping-cost
+references:
+  - title: IVFcost.co Open Data Catalog & Methodology
+    reference: https://ivfcost.co/data
