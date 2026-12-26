@@ -1,0 +1,16 @@
+---
+title: Far Out Global Expedition, Polar & Dive Liveaboard Routes (2027)
+homepage: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/
+category: GIS
+description: CC BY 4.0 open geographic and pricing dataset covering 678 extreme experiences across 92 countries, 681 multi-day expedition routes, 58 destination operator comparison hubs, 26 geocoded Antarctica/Svalbard/Greenland polar expeditions and global dive liveaboards (GeoJSON/CSV/JSON), and 8 downloadable WGS84 GPX 1.1 trek route packs (Kilimanjaro, Everest Base Camp, Inca Trail, Patagonia W-Trek, Tour du Mont Blanc, Dolomites Alta Via 1, Iceland Laugavegur, Annapurna Circuit). Direct CSV, JSON, GeoJSON, and GPX downloads with no login required; live API at https://farout.now/api/dataset?scope=routes.
+version: 2027.7.0
+keywords: gis, gpx, geojson, expeditions, trekking, polar, antarctica, dive-liveaboards, travel, routes
+image: none
+temporal: 2026-2028
+spatial: Global (92 countries)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: weekly
+specification: https://farout.now/data
+data_source: https://farout.now/api/dataset?scope=routes
+data_type: CSV, JSON, GeoJSON, GPX
