@@ -1,0 +1,37 @@
+---
+title: US Sales OTE, Pay-Split, and Quota Benchmarks (2027)
+homepage: https://salesjobs.now/sales-quota-benchmarks
+category: Economics
+description: Daily-refreshed primary-source dataset of US sales job compensation (base, OTE, base/variable pay splits, annual sales quotas, quota-to-OTE multiples, guaranteed ramps, and commission draws) read directly from 47,000+ open US quota-carrying sales postings across 5,500+ employers. Covers Account Executives, SDRs/BDRs, Sales Engineers, Account Managers, Customer Success, and Sales Leadership. Available as keyless JSON, CSV, and Markdown under CC BY 4.0.
+version: 1.0
+keywords: sales compensation, OTE, salary, quota, labor economics, B2B sales, SaaS, remote work, job postings
+image:
+temporal: 2026-2027
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://salesjobs.now/sales-quota-benchmarks
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: SalesJobs.Now
+    web: https://salesjobs.now/
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://salesjobs.now/
+issued_time: 2026.12
+sources:
+  - name: 2027 US Sales Quota, Pay-Split, Ramp & Draw Benchmarks (JSON)
+    access_url: https://salesjobs.now/sales-quota-benchmarks.json
+  - name: 2027 US SaaS & Enterprise Sales OTE Benchmarks (JSON)
+    access_url: https://salesjobs.now/feeds/2027-saas-enterprise-ote.json
+  - name: 2027 US SaaS & Enterprise Sales OTE Benchmarks (CSV)
+    access_url: https://salesjobs.now/feeds/2027-saas-enterprise-ote.csv
+references:
+  - title: Live 2027 US Sales Quota & Pay-Split Benchmarks
+    reference: https://salesjobs.now/sales-quota-benchmarks
+  - title: Open 2027 US Sales OTE Dataset Repository
+    reference: https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027
