@@ -1,0 +1,38 @@
+---
+title: BuyMacbook.co Global MacBook Street Prices & Apple Parity Dataset
+homepage: https://buymacbook.co/data
+category: Economics
+description: Hourly-verified retail and certified refurbished Apple MacBook street prices across 23 countries, paired with Black Friday 2026 vs post-Christmas same-shop comparisons (8,065 pairs) and Apple official store price parity across 35 countries (8,539 rows). Every row records model, chip, unified memory, SSD, condition, retailer, currency, and verification date; available as CSV, Schema.org DataFeed JSON, and a keyless MCP server.
+version: 1.5.0
+keywords: hardware pricing, consumer electronics, MacBook, Apple, e-commerce, refurbished electronics, cross-country price parity, open data
+temporal: 2026-2027
+spatial: 35 countries (US, UK, Canada, Australia, Europe, Asia-Pacific)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://buymacbook.co/methodology
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: BuyMacbook.co
+    web: https://buymacbook.co/
+organization:
+  - name: BuyMacbook.co
+    web: https://buymacbook.co/
+issued_time: 2026.12
+sources:
+  - name: Live 16-Country MacBook Street-Price Catalogue (CSV)
+    access_url: https://buymacbook.co/feeds/catalog.csv
+  - name: Live 16-Country MacBook Street-Price Catalogue (Schema.org DataFeed JSON)
+    access_url: https://buymacbook.co/feeds/catalog.json
+  - name: GitHub Open Data Pack (Post-Christmas vs Black Friday 2026 & January 2027)
+    access_url: https://github.com/founden-bot/macbook-january-2027-price-drops
+  - name: Hugging Face Dataset (12,885+ rows, 13 countries)
+    access_url: https://huggingface.co/datasets/buymacbookco/macbook-holiday-prices-2026-2027
+references:
+  - title: Verification methodology and data dictionary
+    reference: https://buymacbook.co/methodology
+  - title: Open MacBook buying-options dataset portal
+    reference: https://buymacbook.co/data
