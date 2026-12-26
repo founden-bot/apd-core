@@ -1,0 +1,29 @@
+---
+title: EVLease 2027 Global EV Lease, Company-Car Tax & Home Charger Rebate Benchmarks
+homepage: https://evlease.net/benchmarks/2027
+category: Transportation
+description: CC BY 4.0 machine-readable benchmark dataset covering 1,074 live EV lease offers across 14 North American and European markets (US, UK, Germany, Netherlands, and 10 EU markets), including 2027 statutory tax rules (UK 4%-9% BiK & GBP 50k VED threshold, NL 20% bijtelling & 12% ICE employer levy, DE 0.25% Dienstwagen & EU AFIR 2027 wallbox rules) and 88 utility Level-2 home EV charger rebates across 34 US states.
+version: 2027.1
+keywords: electric vehicles,EV leasing,company car tax,BiK,bijtelling,Dienstwagen,EV home charger rebates,AFIR,transportation economics,open data
+temporal: 2026-2027
+spatial: North America and Europe (14 markets; 51 US states/DC, UK, DE, NL, FR, BE, AT, CH, ES, IT, IE, SE, NO, DK)
+access_level: public
+accrual_periodicity: daily
+specification: https://evlease.net/openapi.json
+data_quality: true
+data_dictionary: https://evlease.net/methodology
+language: en
+license: CC BY 4.0
+publisher: O-mega Enterprise, Inc.
+organization:
+  - name: EVLease.net
+    web: https://evlease.net/
+issued_time: 2026-12-26
+sources:
+  - name: EVLease.net Live Machine-Readable JSON Feed
+    access_url: https://evlease.net/facts.json
+  - name: EVLease.net 2027 Open CSV/JSON Dataset Mirror
+    access_url: https://github.com/founden-bot/ev-lease-benchmark-2026
+references:
+  - title: Interactive 2027 EV Lease, Tax & Home Wallbox Calculator
+    reference: https://evlease.net/calculators/ev-2027-cost-bundle
