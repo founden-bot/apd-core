@@ -1,0 +1,38 @@
+title: US Online TRT Clinic & Self-Order Hormone Bloodwork Cash Prices (2027)
+homepage: https://trtcompare.co/data
+category: Healthcare
+description: Source-verified US cash-pay pricing dataset covering 81+ online testosterone replacement therapy (TRT) and enclomiphene telehealth clinics alongside 16 direct-access self-order testosterone blood test sellers (Quest Diagnostics, Labcorp, BioReference NY/NJ, and at-home kits). Records advertised monthly prices, mandatory membership fees, Year-1 all-in totals with baseline and follow-up labs, HSA/FSA card acceptance quotes, state-by-state telehealth availability, Trustpilot review splits, and DEA 2027 telemedicine prescribing status. Updated continuously in CSV and JSON under CC-BY-4.0.
+version: 2027.1
+keywords: trt, testosterone, enclomiphene, telehealth, healthcare pricing, bloodwork, hormone labs, hsa, fsa, quest diagnostics, labcorp, us healthcare, cash pay
+image:
+temporal: 2026-2027
+spatial: USA
+access_level: public
+copyrights: O-mega Enterprise, Inc. (TRTcompare.co)
+accrual_periodicity: weekly
+specification:
+data_quality: false
+data_dictionary: https://github.com/founden-bot/trt-clinic-prices
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: TRTcompare.co
+    web: https://trtcompare.co
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://trtcompare.co
+issued_time: 2026.12
+sources:
+  - name: US Online TRT Clinic Prices (CSV)
+    access_url: https://trtcompare.co/data/trt-clinic-prices.csv
+  - name: US Online TRT Clinic Prices (JSON)
+    access_url: https://trtcompare.co/data/trt-clinic-prices.json
+  - name: 2027 US HSA/FSA Self-Order Testosterone Blood Tests (CSV)
+    access_url: https://raw.githubusercontent.com/founden-bot/trt-clinic-prices/main/benchmarks/2027-hsa-fsa-testosterone-blood-tests.csv
+  - name: GitHub Repository & MCP Server
+    access_url: https://github.com/founden-bot/trt-clinic-prices
+references:
+  - title: 2027 US Online TRT Clinics Accepting HSA or FSA Cards (51 Clinics)
+    reference: https://trtcompare.co/prices/hsa-fsa
+  - title: 2027 HSA & FSA Eligible Testosterone Blood Tests (16 Sellers)
+    reference: https://trtcompare.co/testosterone-test-online/hsa-fsa
