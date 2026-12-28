@@ -1,0 +1,27 @@
+---
+title: Humanome Open Human Anatomy & 172 Muscles OIA Dataset (CC BY-SA 4.0)
+homepage: https://zenodo.org/records/25732687
+category: Healthcare
+description: Open-licensed (CC BY-SA 4.0) structured human anatomy datasets containing 172 skeletal muscles with origin, insertion, primary action, nerve innervation, and arterial blood supply (CSV and JSON), plus a 54-record clinical and surgical anatomy localization benchmark (JSONL and CSV) for medical, nursing, physician assistant, and physical therapy education.
+version: "2027.5"
+keywords: anatomy, human-anatomy, muscles, medical-education, healthcare, nursing, physical-therapy, oer
+temporal: 2026-12
+copyrights: CC BY-SA 4.0
+accrual_periodicity: irregular
+specification:
+data_dictionary: https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/blob/main/spring-2027-packs/SPRING-2027-NURSING-PA-DPT-INSTRUCTOR-GUIDE.md
+language: en
+publisher:
+  - name: Humanome
+    web: https://humanome.co
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://humanome.co
+sources:
+  - name: Zenodo CERN Permanent Archive (DOI 10.5281/zenodo.25732687)
+    access_url: https://zenodo.org/records/25732687
+  - name: GitHub Open Anatomy Study Packs Repository
+    access_url: https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027
+references:
+  - title: Interactive 3D Muscle Origins and Insertions Practical Companion
+    reference: https://humanome.co/quiz/muscle-attachments
