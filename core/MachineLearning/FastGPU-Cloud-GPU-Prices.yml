@@ -1,0 +1,39 @@
+---
+title: FastGPU Cloud GPU Rental Prices and Daily Fixings
+homepage: https://fastgpu.co/dataset
+category: MachineLearning
+description: Open live cloud GPU rental prices, daily historical price fixings, stock availability observations, and hardware-timed vLLM serving benchmarks across 67 cloud providers and 76 GPU models (B300, B200, H200, H100, A100, RTX PRO 6000, RTX 5090, RTX 4090, MI350X, MI300X). Updated continuously as CSV, JSON, and keyless REST/MCP APIs with no signup required.
+version: 2026-12-30
+keywords: GPU, cloud computing, LLM, machine learning, GPU pricing, vLLM benchmarks, AI infrastructure
+image:
+temporal: 2026-present
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/fastgpu/cloud-gpu-prices
+language: en
+license: CC BY 4.0
+publisher:
+  - name: FastGPU
+    web: https://fastgpu.co
+organization:
+  - name: FastGPU
+    web: https://fastgpu.co
+issued_time: 2026.12
+sources:
+  - name: gpu-prices-current.csv
+    access_url: https://fastgpu.co/api/v1/dataset/gpu-prices-current.csv
+  - name: gpu-price-fixings.csv
+    access_url: https://fastgpu.co/api/v1/dataset/gpu-price-fixings.csv
+  - name: GitHub mirror (refreshed 4x daily)
+    access_url: https://github.com/founden-bot/fastgpu-cloud-gpu-prices
+  - name: Hugging Face Dataset mirror
+    access_url: https://huggingface.co/datasets/fastgpu/cloud-gpu-prices
+  - name: Zenodo Archive (DOI 10.5281/zenodo.25646179)
+    access_url: https://doi.org/10.5281/zenodo.25646179
+references:
+  - title: FastGPU Dataset Documentation
+    reference: https://fastgpu.co/dataset
