@@ -1,0 +1,37 @@
+---
+title: Clinical Trial Results Expected in 2027 (Primary-Source Biotech Readouts)
+homepage: https://github.com/founden-bot/expected-trial-results-2027
+category: Healthcare
+description: 296 upcoming Phase 2 and Phase 3 clinical trial readouts announced by 175 biopharma companies for 2027, each with the company's verbatim sentence, announcement date, source URL, and verified ClinicalTrials.gov primary completion date comparisons. Refreshed daily as CSV, JSON, and Apache Parquet under CC BY 4.0.
+version: "2026.12"
+keywords: clinical trials, biotech, pharma, Phase 3, readouts, ClinicalTrials.gov, drug development, FDA, healthcare
+image:
+temporal: 2026-12/2027-12
+spatial: Global
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: false
+data_dictionary: https://github.com/founden-bot/expected-trial-results-2027/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: NewScience
+    web: https://newscience.ac/expected-trial-results
+organization:
+  - name: NewScience
+    web: https://newscience.ac/
+issued_time: 2026-12-26
+sources:
+  - name: GitHub repository (CSV, JSON, Parquet)
+    access_url: https://github.com/founden-bot/expected-trial-results-2027
+  - name: CSV download
+    access_url: https://raw.githubusercontent.com/founden-bot/expected-trial-results-2027/main/data/expected-trial-results.csv
+  - name: JSON API
+    access_url: https://newscience.ac/api/v1/expected-readouts
+references:
+  - title: Trial results expected in 2027 (interactive calendar with source quotes)
+    reference: https://newscience.ac/expected-trial-results
+  - title: ClinicalTrials.gov primary completion date comparison
+    reference: https://newscience.ac/expected-trial-results/primary-completion-dates
