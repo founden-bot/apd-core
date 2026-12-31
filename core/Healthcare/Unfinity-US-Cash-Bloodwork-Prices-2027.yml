@@ -1,0 +1,31 @@
+title: Unfinity US Cash-Pay Blood Work & CPT Lab Price Index (2027)
+homepage: https://unfinity.co/prices
+category: Healthcare
+description: Verified US self-pay clinical laboratory blood test and biomarker pricing dataset covering 493 itemized cash quotes across 82 biomarkers and bundled panels from 19 US direct-to-consumer lab providers and longevity memberships (Quest Diagnostics, Labcorp, BioReference NY/NJ, and at-home CLIA kits). Each record captures list test price, mandatory per-order phlebotomy/physician requisition fees, 50-state availability (including NY/NJ/RI rules), HSA/FSA eligibility, and CPT code benchmarks against official 2027 CMS Medicare Clinical Laboratory Fee Schedule (CLFS) rates across 54 CPT codes. Published under CC BY 4.0 as downloadable CSVs, a keyless JSON REST API, a remote MCP server, and a permanent CERN Zenodo record (DOI 10.5281/zenodo.25825715).
+version: 1.7.0
+keywords: healthcare, blood-tests, laboratory-pricing, biomarkers, cpt-codes, medicare-clfs, cash-pay, medical-billing, price-transparency, united-states
+image:
+temporal: 2026-2027
+spatial: United States
+access_level: public
+copyrights: Unfinity (CC BY 4.0)
+accrual_periodicity: monthly
+specification: https://unfinity.co/openapi.json
+data_quality: true
+data_dictionary: https://github.com/founden-bot/unfinity-bloodwork-mcp
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: Unfinity
+    web: https://unfinity.co
+organization:
+  - name: O-mega Enterprise, Inc.
+    web: https://unfinity.co
+issued_time: 2026-12-31
+sources:
+  - name: GitHub CSVs & OpenAPI (v1.7.0)
+    access_url: https://github.com/founden-bot/unfinity-bloodwork-mcp
+  - name: CERN Zenodo Permanent Record (DOI 10.5281/zenodo.25825715)
+    access_url: https://zenodo.org/records/25825715
+  - name: Live JSON Feed
+    access_url: https://unfinity.co/jan-2027-bloodwork-prices.json
